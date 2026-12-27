@@ -13,6 +13,8 @@ A curated list of useful sewing tools, calculators, and resources for makers.
 - [Fabric Converter](https://yardage-calc.com/fabric-converter.html) — Convert between yards, inches, meters, and centimeters.
 - [Fabric Width Converter](https://yardage-calc.com/fabric-width-converter.html) — Compare yardage across different fabric widths.
 - [Upholstery Fabric Calculator](https://yardage-calc.com/upholstery-fabric-yardage.html) — Calculate fabric for sofas, chairs, and ottomans.
+- [Cross Stitch Fabric Size Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-fabric-size-calculator/) - Finished design size and fabric piece to cut from a pattern stitch count, Aida or evenweave count and margin, in inches and centimetres.
+- [Cross Stitch Floss Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - Estimate how many skeins of embroidery floss a cross stitch pattern needs per colour.
 - [sew-calc](https://github.com/kinueng/sew-calc) — Open source sewing and quilting calculator (GitHub).
 
 ## Fabric Weight & Reference
